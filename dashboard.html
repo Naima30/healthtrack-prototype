@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HealthTrack Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadUser()">
+
+<div class="header">
+    <h2>HealthTrack Dashboard</h2>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<div class="card">
+    <h3>Welcome, <span id="username"></span></h3>
+</div>
+
+<div class="card">
+    <h3>Daily Water Intake</h3>
+    <input type="number" id="water" placeholder="Glasses of water">
+    <button onclick="saveWater()">Save</button>
+    <p id="waterResult"></p>
+</div>
+
+<div class="card">
+    <h3>Physical Activity</h3>
+    <input type="text" id="activity" placeholder="Activity (Walking, Yoga...)">
+    <input type="number" id="minutes" placeholder="Minutes">
+    <button onclick="saveActivity()">Save</button>
+    <p id="activityResult"></p>
+</div>
+
+<div class="card">
+    <h3>Health Summary</h3>
+    <p id="summary"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

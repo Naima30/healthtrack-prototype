@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HealthTrack Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>HealthTrack</h1>
+    <p>Login to your account</p>
+
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button onclick="login()">Login</button>
+</div>
+
+<script>
+function login() {
+    let user = document.getElementById("username").value;
+    if (user === "") {
+        alert("Please enter username");
+    } else {
+        localStorage.setItem("user", user);
+        window.location.href = "dashboard.html";
+    }
+}
+</script>
+
+</body>
+</html>
